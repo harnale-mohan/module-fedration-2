@@ -7,7 +7,7 @@ const routes: Routes = [
     path : 'remote',
     loadChildren : () => loadRemoteModule({
       type : 'module',
-      remoteEntry : 'http://localhost:4201/remoteEntry.js',
+     remoteEntry: "https://remote-9i8ps2r64-mohans-projects-8dfb1e6b.vercel.app/remoteEntry.js",
       exposedModule : './AppModule'
     }).then(m => m.AppModule)
   }
